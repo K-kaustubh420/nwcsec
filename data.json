@@ -1,0 +1,867 @@
+[
+    {
+      "timestamp": "2025-08-11 14:32:21",
+      "device_name": "motorola edge 40 neo",
+      "mac_address": "CB:9F:0C:7F:05:2C",
+      "rssi": -79,
+      "estimated_distance": "2.5m",
+      "bluetooth_device_address": "CB:9F:0C:7F:05:2C",
+      "lmp_version": "v5.1",
+      "oui_company": "MediaTek, Inc.",
+      "manufacturer": "Motorola",
+      "modalias": "bluetooth:v0008p2E81d2020",
+      "class": "phone",
+      "icon": "phone",
+      "battery_percentage": "Not available",
+      "uuid": [
+        "OBEX Object Push",
+        "Audio Source",
+        "A/V Remote Control Target",
+        "Handsfree Audio Gateway",
+        "Phonebook Access Server",
+        "Message Access Server"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Android",
+        "os_version": "14.0.1"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2024-12345",
+          "severity": 7.8,
+          "description": "Bluetooth pairing bypass vulnerability in Android 14.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-12345"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:32:21",
+      "device_name": "Mi Smart Speaker",
+      "mac_address": "AA:BB:CC:11:22:33",
+      "rssi": -65,
+      "estimated_distance": "1.2m",
+      "bluetooth_device_address": "AA:BB:CC:11:22:33",
+      "lmp_version": "v4.2",
+      "oui_company": "Xiaomi Inc.",
+      "manufacturer": "Xiaomi",
+      "modalias": "bluetooth:v0008p1234d5678",
+      "class": "audio",
+      "icon": "speaker",
+      "battery_percentage": "Not available",
+      "uuid": [
+        "Audio Sink",
+        "A/V Remote Control Target",
+        "Generic Access Profile"
+      ],
+      "security": {
+        "encryption": "Partial",
+        "dos_attack_risk": "Medium",
+        "mac_spoofing_risk": "Vendor OUI mismatch",
+        "operating_system": "Proprietary RTOS",
+        "os_version": "3.2"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2023-98765",
+          "severity": 9.1,
+          "description": "Unauthenticated remote control via Bluetooth AVRCP profile.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-98765"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:33:10",
+      "device_name": "Fitbit Versa 3",
+      "mac_address": "11:22:33:44:55:66",
+      "rssi": -88,
+      "estimated_distance": "4.3m",
+      "bluetooth_device_address": "11:22:33:44:55:66",
+      "lmp_version": "v5.0",
+      "oui_company": "Fitbit Inc.",
+      "manufacturer": "Fitbit",
+      "modalias": "bluetooth:v0008p5678d1234",
+      "class": "wearable",
+      "icon": "watch",
+      "battery_percentage": 65,
+      "uuid": [
+        "Heart Rate",
+        "Battery Service",
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Fitbit OS",
+        "os_version": "5.2"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:34:00",
+      "device_name": "Unknown IoT Lightbulb",
+      "mac_address": "33:44:55:66:77:88",
+      "rssi": -70,
+      "estimated_distance": "2.0m",
+      "bluetooth_device_address": "33:44:55:66:77:88",
+      "lmp_version": "v3.4",
+      "oui_company": "Unknown Vendor",
+      "manufacturer": "Unknown",
+      "modalias": "bluetooth:v0008p0000d0000",
+      "class": "lighting",
+      "icon": "lightbulb",
+      "battery_percentage": "Not applicable",
+      "uuid": [
+        "Generic Access Profile",
+        "Generic Attribute Profile"
+      ],
+      "security": {
+        "encryption": "Unsecure",
+        "dos_attack_risk": "High",
+        "mac_spoofing_risk": "Possible spoofing",
+        "operating_system": "Unknown",
+        "os_version": "N/A"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2022-54321",
+          "severity": 9.5,
+          "description": "Remote code execution vulnerability on unpatched IoT lightbulbs.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-54321"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:34:10",
+      "device_name": "Dell Latitude Laptop",
+      "mac_address": "44:55:66:77:88:99",
+      "rssi": -60,
+      "estimated_distance": "1.0m",
+      "bluetooth_device_address": "44:55:66:77:88:99",
+      "lmp_version": "v6.0",
+      "oui_company": "Dell Inc.",
+      "manufacturer": "Dell",
+      "modalias": "bluetooth:v0008p9999d8888",
+      "class": "laptop",
+      "icon": "laptop",
+      "battery_percentage": 90,
+      "uuid": [
+        "File Transfer",
+        "Handsfree Audio Gateway",
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Windows 11",
+        "os_version": "21H2"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2023-11111",
+          "severity": 6.7,
+          "description": "Windows Bluetooth stack denial of service vulnerability.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-11111"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:34:20",
+      "device_name": "Amazon Echo Dot",
+      "mac_address": "55:66:77:88:99:AA",
+      "rssi": -50,
+      "estimated_distance": "0.8m",
+      "bluetooth_device_address": "55:66:77:88:99:AA",
+      "lmp_version": "v5.2",
+      "oui_company": "Amazon Technologies Inc.",
+      "manufacturer": "Amazon",
+      "modalias": "bluetooth:v0008pabcd1234",
+      "class": "smart_speaker",
+      "icon": "speaker",
+      "battery_percentage": "Not applicable",
+      "uuid": [
+        "Audio Sink",
+        "Generic Access Profile",
+        "Generic Attribute Profile"
+      ],
+      "security": {
+        "encryption": "Partial",
+        "dos_attack_risk": "Medium",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Fire OS",
+        "os_version": "7.3"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:35:00",
+      "device_name": "Sony WH-1000XM4",
+      "mac_address": "66:77:88:99:AA:BB",
+      "rssi": -55,
+      "estimated_distance": "1.5m",
+      "bluetooth_device_address": "66:77:88:99:AA:BB",
+      "lmp_version": "v4.1",
+      "oui_company": "Sony Corporation",
+      "manufacturer": "Sony",
+      "modalias": "bluetooth:v0008p4321d8765",
+      "class": "audio",
+      "icon": "headphones",
+      "battery_percentage": 75,
+      "uuid": [
+        "Audio Sink",
+        "Handsfree Audio Gateway"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Proprietary",
+        "os_version": "N/A"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:35:15",
+      "device_name": "Raspberry Pi Zero W",
+      "mac_address": "77:88:99:AA:BB:CC",
+      "rssi": -70,
+      "estimated_distance": "2.8m",
+      "bluetooth_device_address": "77:88:99:AA:BB:CC",
+      "lmp_version": "v5.0",
+      "oui_company": "Raspberry Pi Foundation",
+      "manufacturer": "Raspberry Pi",
+      "modalias": "bluetooth:v0008p7788d7766",
+      "class": "embedded",
+      "icon": "chip",
+      "battery_percentage": "N/A",
+      "uuid": [
+        "Device Information",
+        "Generic Access Profile"
+      ],
+      "security": {
+        "encryption": "Partial",
+        "dos_attack_risk": "Medium",
+        "mac_spoofing_risk": "Possible spoofing",
+        "operating_system": "Raspberry Pi OS",
+        "os_version": "11 (Bullseye)"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2023-33333",
+          "severity": 8.2,
+          "description": "Privilege escalation vulnerability in Raspberry Pi Bluetooth stack.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-33333"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:35:30",
+      "device_name": "Nest Thermostat",
+      "mac_address": "88:99:AA:BB:CC:DD",
+      "rssi": -60,
+      "estimated_distance": "1.9m",
+      "bluetooth_device_address": "88:99:AA:BB:CC:DD",
+      "lmp_version": "v4.0",
+      "oui_company": "Google LLC",
+      "manufacturer": "Nest",
+      "modalias": "bluetooth:v0008p4433d2211",
+      "class": "thermostat",
+      "icon": "thermometer",
+      "battery_percentage": 90,
+      "uuid": [
+        "Temperature Measurement",
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Nest OS",
+        "os_version": "2.5.1"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:36:00",
+      "device_name": "Unknown Device 1",
+      "mac_address": "99:AA:BB:CC:DD:EE",
+      "rssi": -85,
+      "estimated_distance": "3.5m",
+      "bluetooth_device_address": "99:AA:BB:CC:DD:EE",
+      "lmp_version": "v3.2",
+      "oui_company": "Unknown Vendor",
+      "manufacturer": "Unknown",
+      "modalias": "bluetooth:v0008p0000d0000",
+      "class": "unknown",
+      "icon": "question",
+      "battery_percentage": "N/A",
+      "uuid": [],
+      "security": {
+        "encryption": "Unsecure",
+        "dos_attack_risk": "High",
+        "mac_spoofing_risk": "Possible spoofing",
+        "operating_system": "Unknown",
+        "os_version": "N/A"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2021-11111",
+          "severity": 9.8,
+          "description": "Generic vulnerability affecting unknown Bluetooth devices.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2021-11111"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:36:20",
+      "device_name": "Apple iPhone 14 Pro",
+      "mac_address": "AA:BB:CC:DD:EE:FF",
+      "rssi": -50,
+      "estimated_distance": "1.0m",
+      "bluetooth_device_address": "AA:BB:CC:DD:EE:FF",
+      "lmp_version": "v6.0",
+      "oui_company": "Apple Inc.",
+      "manufacturer": "Apple",
+      "modalias": "bluetooth:v0008pabcddcba",
+      "class": "phone",
+      "icon": "phone",
+      "battery_percentage": 85,
+      "uuid": [
+        "OBEX Object Push",
+        "Audio Source",
+        "Handsfree Audio Gateway",
+        "Phonebook Access Server"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "iOS",
+        "os_version": "17.0"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2024-54321",
+          "severity": 6.5,
+          "description": "Bluetooth LE information disclosure vulnerability on iOS 17.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-54321"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:36:45",
+      "device_name": "Google Pixel 7",
+      "mac_address": "BB:CC:DD:EE:FF:00",
+      "rssi": -55,
+      "estimated_distance": "1.3m",
+      "bluetooth_device_address": "BB:CC:DD:EE:FF:00",
+      "lmp_version": "v5.2",
+      "oui_company": "Google LLC",
+      "manufacturer": "Google",
+      "modalias": "bluetooth:v0008p1234abcd",
+      "class": "phone",
+      "icon": "phone",
+      "battery_percentage": 90,
+      "uuid": [
+        "OBEX Object Push",
+        "Audio Source",
+        "A/V Remote Control Target"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Android",
+        "os_version": "13"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:37:10",
+      "device_name": "Samsung Galaxy Watch 5",
+      "mac_address": "CC:DD:EE:FF:00:11",
+      "rssi": -68,
+      "estimated_distance": "2.1m",
+      "bluetooth_device_address": "CC:DD:EE:FF:00:11",
+      "lmp_version": "v5.0",
+      "oui_company": "Samsung Electronics",
+      "manufacturer": "Samsung",
+      "modalias": "bluetooth:v0008p5678ef12",
+      "class": "wearable",
+      "icon": "watch",
+      "battery_percentage": 60,
+      "uuid": [
+        "Heart Rate",
+        "Battery Service",
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Partial",
+        "dos_attack_risk": "Medium",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Tizen",
+        "os_version": "5.5"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2023-22222",
+          "severity": 8.0,
+          "description": "Bluetooth LE privacy vulnerability on Tizen.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-22222"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:37:45",
+      "device_name": "Logitech MX Master 3",
+      "mac_address": "DD:EE:FF:00:11:22",
+      "rssi": -75,
+      "estimated_distance": "2.7m",
+      "bluetooth_device_address": "DD:EE:FF:00:11:22",
+      "lmp_version": "v4.0",
+      "oui_company": "Logitech",
+      "manufacturer": "Logitech",
+      "modalias": "bluetooth:v0008p4321d1111",
+      "class": "peripheral",
+      "icon": "mouse",
+      "battery_percentage": 45,
+      "uuid": [
+        "Human Interface Device",
+        "Battery Service"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Embedded Firmware",
+        "os_version": "1.0"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:38:10",
+      "device_name": "Apple AirPods Pro",
+      "mac_address": "EE:FF:00:11:22:33",
+      "rssi": -45,
+      "estimated_distance": "0.7m",
+      "bluetooth_device_address": "EE:FF:00:11:22:33",
+      "lmp_version": "v6.0",
+      "oui_company": "Apple Inc.",
+      "manufacturer": "Apple",
+      "modalias": "bluetooth:v0008pabc1234",
+      "class": "audio",
+      "icon": "earbuds",
+      "battery_percentage": 70,
+      "uuid": [
+        "Audio Sink",
+        "Handsfree Audio Gateway"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "iOS",
+        "os_version": "16.5"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:38:45",
+      "device_name": "Philips Hue Bridge",
+      "mac_address": "FF:00:11:22:33:44",
+      "rssi": -65,
+      "estimated_distance": "1.8m",
+      "bluetooth_device_address": "FF:00:11:22:33:44",
+      "lmp_version": "v3.3",
+      "oui_company": "Signify N.V.",
+      "manufacturer": "Philips",
+      "modalias": "bluetooth:v0008p7777d5555",
+      "class": "smart_home",
+      "icon": "bridge",
+      "battery_percentage": "N/A",
+      "uuid": [
+        "Generic Access Profile",
+        "Generic Attribute Profile"
+      ],
+      "security": {
+        "encryption": "Partial",
+        "dos_attack_risk": "Medium",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Zigbee OS",
+        "os_version": "2.1"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:39:00",
+      "device_name": "Unknown Device 2",
+      "mac_address": "00:11:22:33:44:55",
+      "rssi": -80,
+      "estimated_distance": "3.0m",
+      "bluetooth_device_address": "00:11:22:33:44:55",
+      "lmp_version": "v3.0",
+      "oui_company": "Unknown Vendor",
+      "manufacturer": "Unknown",
+      "modalias": "bluetooth:v0008p0000d0000",
+      "class": "unknown",
+      "icon": "question",
+      "battery_percentage": "N/A",
+      "uuid": [],
+      "security": {
+        "encryption": "Unsecure",
+        "dos_attack_risk": "High",
+        "mac_spoofing_risk": "Possible spoofing",
+        "operating_system": "Unknown",
+        "os_version": "N/A"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2020-99999",
+          "severity": 9.9,
+          "description": "Unknown device firmware vulnerability leading to remote control.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-99999"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:39:30",
+      "device_name": "HP EliteBook 840",
+      "mac_address": "11:22:33:44:55:66",
+      "rssi": -60,
+      "estimated_distance": "1.5m",
+      "bluetooth_device_address": "11:22:33:44:55:66",
+      "lmp_version": "v5.0",
+      "oui_company": "HP Inc.",
+      "manufacturer": "HP",
+      "modalias": "bluetooth:v0008p9999d1234",
+      "class": "laptop",
+      "icon": "laptop",
+      "battery_percentage": 75,
+      "uuid": [
+        "File Transfer",
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Windows 10",
+        "os_version": "21H1"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:40:00",
+      "device_name": "Nest Cam IQ",
+      "mac_address": "22:33:44:55:66:77",
+      "rssi": -70,
+      "estimated_distance": "2.2m",
+      "bluetooth_device_address": "22:33:44:55:66:77",
+      "lmp_version": "v4.1",
+      "oui_company": "Google LLC",
+      "manufacturer": "Nest",
+      "modalias": "bluetooth:v0008p3344d5566",
+      "class": "camera",
+      "icon": "camera",
+      "battery_percentage": "N/A",
+      "uuid": [
+        "Video Streaming",
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Partial",
+        "dos_attack_risk": "Medium",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Nest OS",
+        "os_version": "3.0"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:40:30",
+      "device_name": "Garmin Forerunner 945",
+      "mac_address": "33:44:55:66:77:88",
+      "rssi": -65,
+      "estimated_distance": "1.8m",
+      "bluetooth_device_address": "33:44:55:66:77:88",
+      "lmp_version": "v5.0",
+      "oui_company": "Garmin Ltd.",
+      "manufacturer": "Garmin",
+      "modalias": "bluetooth:v0008p5566d7788",
+      "class": "wearable",
+      "icon": "watch",
+      "battery_percentage": 55,
+      "uuid": [
+        "Heart Rate",
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Garmin OS",
+        "os_version": "4.0"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:41:00",
+      "device_name": "Amazon Kindle Paperwhite",
+      "mac_address": "44:55:66:77:88:99",
+      "rssi": -72,
+      "estimated_distance": "2.0m",
+      "bluetooth_device_address": "44:55:66:77:88:99",
+      "lmp_version": "v4.0",
+      "oui_company": "Amazon Technologies Inc.",
+      "manufacturer": "Amazon",
+      "modalias": "bluetooth:v0008p7788d5566",
+      "class": "e_reader",
+      "icon": "book",
+      "battery_percentage": 90,
+      "uuid": [
+        "File Transfer",
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Partial",
+        "dos_attack_risk": "Medium",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Fire OS",
+        "os_version": "6.5"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:41:30",
+      "device_name": "Google Nest Hub",
+      "mac_address": "55:66:77:88:99:AA",
+      "rssi": -60,
+      "estimated_distance": "1.0m",
+      "bluetooth_device_address": "55:66:77:88:99:AA",
+      "lmp_version": "v5.1",
+      "oui_company": "Google LLC",
+      "manufacturer": "Google",
+      "modalias": "bluetooth:v0008p1122d3344",
+      "class": "smart_display",
+      "icon": "display",
+      "battery_percentage": "N/A",
+      "uuid": [
+        "Audio Sink",
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Google Cast OS",
+        "os_version": "1.2"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:42:00",
+      "device_name": "Philips Hue Bulb",
+      "mac_address": "66:77:88:99:AA:BB",
+      "rssi": -75,
+      "estimated_distance": "2.2m",
+      "bluetooth_device_address": "66:77:88:99:AA:BB",
+      "lmp_version": "v3.2",
+      "oui_company": "Signify N.V.",
+      "manufacturer": "Philips",
+      "modalias": "bluetooth:v0008p3333d2222",
+      "class": "lighting",
+      "icon": "lightbulb",
+      "battery_percentage": "N/A",
+      "uuid": [
+        "Generic Access Profile",
+        "Generic Attribute Profile"
+      ],
+      "security": {
+        "encryption": "Unsecure",
+        "dos_attack_risk": "High",
+        "mac_spoofing_risk": "Possible spoofing",
+        "operating_system": "Zigbee OS",
+        "os_version": "2.0"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2021-22222",
+          "severity": 9.3,
+          "description": "Vulnerable Zigbee stack allowing remote control of lightbulbs.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2021-22222"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:42:30",
+      "device_name": "JBL Flip 5",
+      "mac_address": "77:88:99:AA:BB:CC",
+      "rssi": -68,
+      "estimated_distance": "1.5m",
+      "bluetooth_device_address": "77:88:99:AA:BB:CC",
+      "lmp_version": "v4.0",
+      "oui_company": "JBL",
+      "manufacturer": "JBL",
+      "modalias": "bluetooth:v0008p4444d5555",
+      "class": "audio",
+      "icon": "speaker",
+      "battery_percentage": 65,
+      "uuid": [
+        "Audio Sink",
+        "Handsfree Audio Gateway"
+      ],
+      "security": {
+        "encryption": "Partial",
+        "dos_attack_risk": "Medium",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "JBL Firmware",
+        "os_version": "1.5"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:43:00",
+      "device_name": "Apple MacBook Pro",
+      "mac_address": "88:99:AA:BB:CC:DD",
+      "rssi": -50,
+      "estimated_distance": "1.0m",
+      "bluetooth_device_address": "88:99:AA:BB:CC:DD",
+      "lmp_version": "v6.0",
+      "oui_company": "Apple Inc.",
+      "manufacturer": "Apple",
+      "modalias": "bluetooth:v0008p5678abcd",
+      "class": "laptop",
+      "icon": "laptop",
+      "battery_percentage": 80,
+      "uuid": [
+        "File Transfer",
+        "Audio Sink",
+        "Handsfree Audio Gateway"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "macOS",
+        "os_version": "13.4"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:43:30",
+      "device_name": "Logitech K380 Keyboard",
+      "mac_address": "99:AA:BB:CC:DD:EE",
+      "rssi": -70,
+      "estimated_distance": "2.0m",
+      "bluetooth_device_address": "99:AA:BB:CC:DD:EE",
+      "lmp_version": "v3.1",
+      "oui_company": "Logitech",
+      "manufacturer": "Logitech",
+      "modalias": "bluetooth:v0008p2222d3333",
+      "class": "peripheral",
+      "icon": "keyboard",
+      "battery_percentage": 55,
+      "uuid": [
+        "Human Interface Device",
+        "Battery Service"
+      ],
+      "security": {
+        "encryption": "Partial",
+        "dos_attack_risk": "Medium",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Embedded Firmware",
+        "os_version": "1.2"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:44:00",
+      "device_name": "Samsung Galaxy Buds Pro",
+      "mac_address": "00:11:22:33:44:55",
+      "rssi": -45,
+      "estimated_distance": "0.6m",
+      "bluetooth_device_address": "00:11:22:33:44:55",
+      "lmp_version": "v5.0",
+      "oui_company": "Samsung Electronics",
+      "manufacturer": "Samsung",
+      "modalias": "bluetooth:v0008p1111d2222",
+      "class": "audio",
+      "icon": "earbuds",
+      "battery_percentage": 85,
+      "uuid": [
+        "Audio Sink",
+        "Handsfree Audio Gateway"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Tizen",
+        "os_version": "5.0"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:44:30",
+      "device_name": "Nest Protect Smoke Detector",
+      "mac_address": "11:22:33:44:55:66",
+      "rssi": -75,
+      "estimated_distance": "2.5m",
+      "bluetooth_device_address": "11:22:33:44:55:66",
+      "lmp_version": "v4.5",
+      "oui_company": "Google LLC",
+      "manufacturer": "Nest",
+      "modalias": "bluetooth:v0008p3333d4444",
+      "class": "sensor",
+      "icon": "smoke-detector",
+      "battery_percentage": 95,
+      "uuid": [
+        "Carbon Monoxide Detection",
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "mac_spoofing_risk": "No mismatch",
+        "operating_system": "Nest OS",
+        "os_version": "4.0"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:45:00",
+      "device_name": "Unknown Peripheral Device",
+      "mac_address": "22:33:44:55:66:77",
+      "rssi": -85,
+      "estimated_distance": "3.3m",
+      "bluetooth_device_address": "22:33:44:55:66:77",
+      "lmp_version": "v3.0",
+      "oui_company": "Unknown Vendor",
+      "manufacturer": "Unknown",
+      "modalias": "bluetooth:v0008p0000d0000",
+      "class": "peripheral",
+      "icon": "question",
+      "battery_percentage": "N/A",
+      "uuid": [],
+      "security": {
+        "encryption": "Unsecure",
+        "dos_attack_risk": "High",
+        "mac_spoofing_risk": "Possible spoofing",
+        "operating_system": "Unknown",
+        "os_version": "N/A"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2020-88888",
+          "severity": 9.6,
+          "description": "Firmware flaw in unknown peripheral device allows remote attacks.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-88888"
+        }
+      ]
+    }
+  ]
+  

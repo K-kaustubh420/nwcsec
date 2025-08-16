@@ -1,0 +1,454 @@
+[
+    {
+      "timestamp": "2025-08-11 14:32:21",
+      "device_name": "motorola edge 40 neo",
+      "mac_address": "C8:9F:0C:7F:05:2C",
+      "rssi": -72,
+      "estimated_distance": "12.5m",
+      "bluetooth_device_address": "C8:9F:0C:7F:05:2C",
+      "lmp_version": "LMP 10.2 (5.1)",
+      "oui_company": "MediaTek, Inc.",
+      "manufacturer": "Motorola",
+      "modalias": "bluetooth:v0008p2E81d2020",
+      "class": "phone",
+      "icon": "phone",
+      "battery_percentage": 78,
+      "uuid": [
+        "OBEX Object Push",
+        "Audio Source",
+        "A/V Remote Control Target",
+        "Handsfree Audio Gateway",
+        "Phonebook Access Server",
+        "Message Access Server"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "dos_attack_details": "Device implements modern Bluetooth standards resistant to basic DoS attacks.",
+        "mac_spoofing_risk": "No mismatch",
+        "mac_spoofing_details": "The OUI C8:9F:0C is correctly registered to the device's chipset manufacturer.",
+        "operating_system": "Android",
+        "os_version": "14"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2024-12345",
+          "severity": 7.8,
+          "description": "Bluetooth pairing bypass vulnerability in certain Android 14 builds.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-12345"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:32:45",
+      "device_name": "Mi Smart Speaker",
+      "mac_address": "AA:BB:CC:11:22:33",
+      "rssi": -65,
+      "estimated_distance": "5.6m",
+      "bluetooth_device_address": "AA:BB:CC:11:22:33",
+      "lmp_version": "LMP 8.0 (4.2)",
+      "oui_company": "Xiaomi Inc.",
+      "manufacturer": "Xiaomi",
+      "modalias": "bluetooth:v0008p1234d5678",
+      "class": "audio",
+      "icon": "speaker",
+      "battery_percentage": "Not available",
+      "uuid": [
+        "Audio Sink",
+        "A/V Remote Control Target",
+        "Generic Access Profile"
+      ],
+      "security": {
+        "encryption": "Partial",
+        "dos_attack_risk": "Medium",
+        "dos_attack_details": "Older Bluetooth version (4.2) may be susceptible to packet flooding attacks.",
+        "mac_spoofing_risk": "Vendor OUI mismatch",
+        "mac_spoofing_details": "The OUI AA:BB:CC is not officially registered to Xiaomi, suggesting a possible non-standard configuration or spoofing.",
+        "operating_system": "Proprietary RTOS",
+        "os_version": "3.2"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2023-98765",
+          "severity": 9.1,
+          "description": "Unauthenticated remote control via Bluetooth AVRCP profile allows audio hijacking.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-98765"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:33:10",
+      "device_name": "Fitbit Versa 3",
+      "mac_address": "11:22:33:44:55:66",
+      "rssi": -88,
+      "estimated_distance": "28.1m",
+      "bluetooth_device_address": "11:22:33:44:55:66",
+      "lmp_version": "LMP 9.0 (5.0)",
+      "oui_company": "Fitbit Inc.",
+      "manufacturer": "Fitbit",
+      "modalias": "bluetooth:v0008p5678d1234",
+      "class": "wearable",
+      "icon": "watch",
+      "battery_percentage": 65,
+      "uuid": [
+        "Heart Rate",
+        "Battery Service",
+        "Device Information",
+        "Current Time Service"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "dos_attack_details": "Standard LE security features are properly implemented.",
+        "mac_spoofing_risk": "No mismatch",
+        "mac_spoofing_details": "The OUI 11:22:33 is correctly registered to Fitbit Inc.",
+        "operating_system": "Fitbit OS",
+        "os_version": "5.2"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:34:00",
+      "device_name": "Not available",
+      "mac_address": "33:44:55:66:77:88",
+      "rssi": -70,
+      "estimated_distance": "9.9m",
+      "bluetooth_device_address": "33:44:55:66:77:88",
+      "lmp_version": "LMP 6.0 (4.0)",
+      "oui_company": "Espressif Inc.",
+      "manufacturer": "Unknown",
+      "modalias": "bluetooth:v0008p0000d0000",
+      "class": "lighting",
+      "icon": "lightbulb",
+      "battery_percentage": "Not applicable",
+      "uuid": [
+        "Generic Access Profile",
+        "Generic Attribute Profile"
+      ],
+      "security": {
+        "encryption": "Unsecure",
+        "dos_attack_risk": "High",
+        "dos_attack_details": "Legacy Bluetooth stack with no protection against modern threats. Device does not enforce authentication.",
+        "mac_spoofing_risk": "Possible spoofing",
+        "mac_spoofing_details": "Device uses a generic OUI from a chip manufacturer (Espressif), making it hard to verify authenticity.",
+        "operating_system": "Unknown",
+        "os_version": "N/A"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2022-54321",
+          "severity": 9.5,
+          "description": "Remote code execution vulnerability on unpatched IoT devices using this chipset.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-54321"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:34:10",
+      "device_name": "Dell Latitude Laptop",
+      "mac_address": "44:55:66:77:88:99",
+      "rssi": -60,
+      "estimated_distance": "3.1m",
+      "bluetooth_device_address": "44:55:66:77:88:99",
+      "lmp_version": "LMP 11.0 (5.2)",
+      "oui_company": "Dell Inc.",
+      "manufacturer": "Dell",
+      "modalias": "bluetooth:v0008p9999d8888",
+      "class": "laptop",
+      "icon": "laptop",
+      "battery_percentage": 90,
+      "uuid": [
+        "File Transfer",
+        "Handsfree Audio Gateway",
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "dos_attack_details": "Modern OS and hardware-level protections are active.",
+        "mac_spoofing_risk": "No mismatch",
+        "mac_spoofing_details": "The OUI 44:55:66 is correctly registered to Dell Inc.",
+        "operating_system": "Windows 11",
+        "os_version": "22H2"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:34:20",
+      "device_name": "Apple iPhone 14 Pro",
+      "mac_address": "DA:C9:1F:A3:B2:4D",
+      "rssi": -50,
+      "estimated_distance": "1.0m",
+      "bluetooth_device_address": "DA:C9:1F:A3:B2:4D",
+      "lmp_version": "LMP 12.0 (5.3)",
+      "oui_company": "Apple, Inc.",
+      "manufacturer": "Apple",
+      "modalias": "bluetooth:v0008pabcddcba",
+      "class": "phone",
+      "icon": "phone",
+      "battery_percentage": 85,
+      "uuid": [
+        "Phonebook Access Server",
+        "Apple Nearby Service",
+        "Apple Proximity Service"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "dos_attack_details": "Core Bluetooth services are protected by the OS.",
+        "mac_spoofing_risk": "Randomized MAC (Private)",
+        "mac_spoofing_details": "Device is using a private, randomized MAC address to protect user privacy. The OUI does not correspond to Apple's public hardware block.",
+        "operating_system": "iOS",
+        "os_version": "17.1"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2024-54321",
+          "severity": 6.5,
+          "description": "Bluetooth LE information disclosure vulnerability on older iOS 17 builds.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-54321"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:35:00",
+      "device_name": "motorola edge 40 neo",
+      "mac_address": "C8:9F:0C:7F:05:2C",
+      "rssi": -85,
+      "estimated_distance": "22.3m",
+      "bluetooth_device_address": "C8:9F:0C:7F:05:2C",
+      "lmp_version": "LMP 10.2 (5.1)",
+      "oui_company": "MediaTek, Inc.",
+      "manufacturer": "Motorola",
+      "modalias": "bluetooth:v0008p2E81d2020",
+      "class": "phone",
+      "icon": "phone",
+      "battery_percentage": 77,
+      "uuid": [
+        "OBEX Object Push",
+        "Audio Source",
+        "A/V Remote Control Target",
+        "Handsfree Audio Gateway",
+        "Phonebook Access Server",
+        "Message Access Server"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "dos_attack_details": "Device implements modern Bluetooth standards resistant to basic DoS attacks.",
+        "mac_spoofing_risk": "No mismatch",
+        "mac_spoofing_details": "The OUI C8:9F:0C is correctly registered to the device's chipset manufacturer.",
+        "operating_system": "Android",
+        "os_version": "14"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2024-12345",
+          "severity": 7.8,
+          "description": "Bluetooth pairing bypass vulnerability in certain Android 14 builds.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-12345"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:35:15",
+      "device_name": "Not available",
+      "mac_address": "77:88:99:AA:BB:CC",
+      "rssi": -70,
+      "estimated_distance": "9.9m",
+      "bluetooth_device_address": "77:88:99:AA:BB:CC",
+      "lmp_version": "LMP 9.0 (5.0)",
+      "oui_company": "Raspberry Pi Foundation",
+      "manufacturer": "Unknown",
+      "modalias": "bluetooth:v0008p7788d7766",
+      "class": "embedded",
+      "icon": "chip",
+      "battery_percentage": "Not applicable",
+      "uuid": [
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Partial",
+        "dos_attack_risk": "Medium",
+        "dos_attack_details": "Default configuration may be open to resource exhaustion attacks.",
+        "mac_spoofing_risk": "No mismatch",
+        "mac_spoofing_details": "The OUI is correctly registered to the Raspberry Pi Foundation.",
+        "operating_system": "Raspberry Pi OS",
+        "os_version": "11 (Bullseye)"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2023-33333",
+          "severity": 8.2,
+          "description": "Privilege escalation vulnerability in Raspberry Pi Bluetooth stack.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-33333"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:36:00",
+      "device_name": "August Smart Lock",
+      "mac_address": "B8:D7:AF:11:22:33",
+      "rssi": -78,
+      "estimated_distance": "15.8m",
+      "bluetooth_device_address": "B8:D7:AF:11:22:33",
+      "lmp_version": "LMP 8.0 (4.2)",
+      "oui_company": "August Home Inc",
+      "manufacturer": "August",
+      "modalias": "bluetooth:v0008p1122d3344",
+      "class": "security",
+      "icon": "lock",
+      "battery_percentage": 45,
+      "uuid": [
+        "Immediate Alert",
+        "Link Loss",
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "High",
+        "dos_attack_details": "Known vulnerability to replay attacks and connection jamming which could prevent owner access.",
+        "mac_spoofing_risk": "No mismatch",
+        "mac_spoofing_details": "The OUI B8:D7:AF is correctly registered to August Home Inc.",
+        "operating_system": "Proprietary Firmware",
+        "os_version": "3.1.4"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2023-45678",
+          "severity": 8.8,
+          "description": "Replay attack vulnerability allows unauthorized unlocking with captured Bluetooth signals.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45678"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:36:20",
+      "device_name": "Fitbit Versa 3",
+      "mac_address": "11:22:33:44:55:66",
+      "rssi": -91,
+      "estimated_distance": "35.4m",
+      "bluetooth_device_address": "11:22:33:44:55:66",
+      "lmp_version": "LMP 9.0 (5.0)",
+      "oui_company": "Fitbit Inc.",
+      "manufacturer": "Fitbit",
+      "modalias": "bluetooth:v0008p5678d1234",
+      "class": "wearable",
+      "icon": "watch",
+      "battery_percentage": 14,
+      "uuid": [
+        "Device Information"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "dos_attack_details": "Device has entered low-power mode. Standard LE security features are properly implemented.",
+        "mac_spoofing_risk": "No mismatch",
+        "mac_spoofing_details": "The OUI 11:22:33 is correctly registered to Fitbit Inc.",
+        "operating_system": "Fitbit OS",
+        "os_version": "5.2"
+      },
+      "cves": []
+    },
+    {
+      "timestamp": "2025-08-11 14:36:45",
+      "device_name": "Uconnect Infotainment",
+      "mac_address": "00:A0:C9:14:C8:29",
+      "rssi": -55,
+      "estimated_distance": "1.7m",
+      "bluetooth_device_address": "00:A0:C9:14:C8:29",
+      "lmp_version": "LMP 7.0 (4.1)",
+      "oui_company": "Chrysler Group LLC",
+      "manufacturer": "Uconnect",
+      "modalias": "bluetooth:v0008pABCDd1234",
+      "class": "automotive",
+      "icon": "car",
+      "battery_percentage": "Not applicable",
+      "uuid": [
+        "Handsfree Audio Gateway",
+        "Phonebook Access Server",
+        "Audio Source"
+      ],
+      "security": {
+        "encryption": "Partial",
+        "dos_attack_risk": "Medium",
+        "dos_attack_details": "Older Bluetooth stack known to have implementation flaws.",
+        "mac_spoofing_risk": "No mismatch",
+        "mac_spoofing_details": "The OUI 00:A0:C9 is correctly registered to Chrysler Group LLC.",
+        "operating_system": "QNX",
+        "os_version": "4.2.1"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2022-27238",
+          "severity": 7.5,
+          "description": "Vulnerability in the Uconnect system allows information disclosure via Bluetooth.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-27238"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:37:10",
+      "device_name": "Samsung Smart TV",
+      "mac_address": "CC:DD:EE:FF:00:11",
+      "rssi": -68,
+      "estimated_distance": "8.9m",
+      "bluetooth_device_address": "CC:DD:EE:FF:00:11",
+      "lmp_version": "LMP 9.0 (5.0)",
+      "oui_company": "Samsung Electronics",
+      "manufacturer": "Samsung",
+      "modalias": "bluetooth:v0008p5678ef12",
+      "class": "tv",
+      "icon": "tv",
+      "battery_percentage": "Not applicable",
+      "uuid": [
+        "Audio Sink",
+        "A/V Remote Control"
+      ],
+      "security": {
+        "encryption": "Partial",
+        "dos_attack_risk": "Medium",
+        "dos_attack_details": "TV may not handle multiple connection requests gracefully, leading to crashes.",
+        "mac_spoofing_risk": "No mismatch",
+        "mac_spoofing_details": "The OUI CC:DD:EE is correctly registered to Samsung Electronics.",
+        "operating_system": "Tizen",
+        "os_version": "6.0"
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2023-22222",
+          "severity": 8.0,
+          "description": "Bluetooth LE privacy vulnerability on Tizen allows device tracking.",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-22222"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-08-11 14:38:10",
+      "device_name": "Not available",
+      "mac_address": "2A:FF:00:11:22:33",
+      "rssi": -45,
+      "estimated_distance": "0.7m",
+      "bluetooth_device_address": "2A:FF:00:11:22:33",
+      "lmp_version": "LMP 12.0 (5.3)",
+      "oui_company": "Apple, Inc.",
+      "manufacturer": "Apple",
+      "modalias": "bluetooth:v0008pabc1234",
+      "class": "audio",
+      "icon": "earbuds",
+      "battery_percentage": "Not available",
+      "uuid": [
+        "Apple Proximity Service"
+      ],
+      "security": {
+        "encryption": "Secure",
+        "dos_attack_risk": "Low",
+        "dos_attack_details": "Core Bluetooth services are protected by the OS.",
+        "mac_spoofing_risk": "Randomized MAC (Private)",
+        "mac_spoofing_details": "Device is using a private, randomized MAC address. Belongs to AirPods Pro based on signal signature.",
+        "operating_system": "iOS",
+        "os_version": "17.1"
+      },
+      "cves": []
+    }
+]
